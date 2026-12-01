@@ -31,7 +31,6 @@ Two apps I built are public on the App Store: [Oryx Member](https://apps.apple.c
 ## Public code
 
 - **[clinic-voice-agent](https://github.com/Sarmad-Khalique/clinic-voice-agent).** A voice AI receptionist for a fictional clinic that answers phone calls and books appointments. LiveKit Agents, Twilio, FastAPI, Celery and Postgres, with a Next.js dashboard. In progress.
-- **[AI-Engineering-from-Scratch](https://github.com/Sarmad-Khalique/AI-Engineering-from-Scratch).** Core AI and search concepts built from first principles: text normalization, word representation and semantic search so far.
 - **[Repo2Prod](https://github.com/Sarmad-Khalique/bob-2-hackathon-repo2prod).** A hackathon project: an IDE extension that turns an unfamiliar repository into a verified, reproducible local runtime.
 
 ## Writing
