@@ -1,16 +1,16 @@
 # Muhammad Sarmad Khalique
 
-**Applied AI Engineer & Fractional Technical Lead**
+**Applied AI Engineer**
 
-I help startups and businesses design, build, launch and scale AI-powered software: AI agents, voice AI and complete SaaS platforms. I am based in Lahore, Pakistan (UTC+5) and work with clients across the US, Canada, Europe and the Gulf.
+I build AI-powered software and take it to production: LLM applications, voice agents and complete SaaS platforms, across backend, web and mobile. I am based in Lahore, Pakistan (UTC+5) and have worked with teams and clients across the US, Canada, Europe and the Gulf.
 
 [Website](https://sarmadkhalique.com) · [Case studies](https://sarmadkhalique.com/work) · [Writing](https://sarmadkhalique.com/insights) · [LinkedIn](https://www.linkedin.com/in/muhammad-sarmad-khalique-9b26a7197/) · [Upwork](https://www.upwork.com/freelancers/~019faa154f4fbeaec0)
 
-## What I do
+## What I build
 
-- **[AI Product Development](https://sarmadkhalique.com/services/ai-product-development).** Taking an AI product from idea or prototype to production-ready software: architecture, backend, frontend, integrations, testing and deployment.
-- **[AI Agents, Voice AI & Workflow Automation](https://sarmadkhalique.com/services/ai-agents-workflow-automation).** Voice agents, conversational AI, RAG systems and AI-driven workflows that connect to the systems a business already runs on, with human approval where it matters.
-- **[Fractional Technical Leadership](https://sarmadkhalique.com/services/fractional-technical-leadership).** Part-time technical ownership for founders and early-stage companies: architecture, roadmap, delivery oversight and hands-on implementation.
+- **[AI products, from prototype to production](https://sarmadkhalique.com/services/ai-product-development).** Architecture, backend, frontend, integrations, testing and deployment.
+- **[AI agents, voice AI and workflow automation](https://sarmadkhalique.com/services/ai-agents-workflow-automation).** Voice agents, conversational AI, RAG systems and AI-driven workflows that connect to the systems a business already runs on, with human approval where it matters.
+- **[Technical leadership](https://sarmadkhalique.com/services/fractional-technical-leadership).** Architecture, roadmap, delivery oversight and hands-on implementation. At Torch Solutions I lead delivery across concurrent client engagements in a five-engineer team.
 
 ## Selected work
 
@@ -57,6 +57,6 @@ Bachelor of Science in Computer Science, University of the Punjab, Lahore (2019 
 | Data and delivery | PostgreSQL, MySQL, Redis, AWS, Docker, Nginx, CI/CD |
 | Integrations | Athenahealth (EHR), Stripe Connect, Twilio |
 
-## Work with me
+## Contact
 
-If you are building an AI product or need part-time technical leadership, [tell me about your project](https://sarmadkhalique.com/contact) or email [hello@sarmadkhalique.com](mailto:hello@sarmadkhalique.com).
+For a project or a role, use the [contact page](https://sarmadkhalique.com/contact), email [hello@sarmadkhalique.com](mailto:hello@sarmadkhalique.com) or message me on [LinkedIn](https://www.linkedin.com/in/muhammad-sarmad-khalique-9b26a7197/).
