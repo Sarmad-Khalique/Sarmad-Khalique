@@ -41,7 +41,6 @@ Two apps I built are public on the App Store: [Oryx Member](https://apps.apple.c
 
 | Role | Where | When |
 | --- | --- | --- |
-| Software Engineer, part-time contract | AI fitness platform, Riyadh (remote). First engineering hire. | May 2025 to present |
 | Software Engineer | Torch Solutions (remote) | July 2024 to present |
 | Software Engineer, full stack | CodeFulcrum, Lahore | December 2022 to September 2024 |
 | Associate Software Engineer | East West Soft (remote) | May 2022 to August 2022 |
