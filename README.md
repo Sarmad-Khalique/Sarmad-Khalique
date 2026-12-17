@@ -23,7 +23,6 @@ Most of my work lives in private client repositories, so it is written up as cas
 | [Voice AI receptionist for a clinic](https://sarmadkhalique.com/work/voice-ai-clinic-receptionist) | A personal project with public code. It verifies the caller, finds free slots and books only after a spoken yes. Deployed and tested on real calls, with measured latency. |
 | [API performance on an AI sales platform](https://sarmadkhalique.com/work/ai-sales-platform-performance-optimization) | Moved the platform to async services and an async database layer, reducing p95 API response time by roughly 60%. |
 | [Multi-tenant AI form builder](https://sarmadkhalique.com/work/ai-form-builder-platform) | Natural-language form generation, a drag-and-drop builder, company workspaces with plan limits, approvals and analytics. |
-| [Real-time voice assistant in a caregiving app](https://sarmadkhalique.com/work/realtime-voice-ai-caregiving-app) | A caregiver task app with a conversational voice assistant, built with the OpenAI Realtime API, Agora and React Native. |
 | [iOS LiDAR scanning app](https://sarmadkhalique.com/work/ios-lidar-scanning-app) | Captures construction sites with ARKit and LiDAR, backed by a Django control panel and a Mac-based photogrammetry pipeline. |
 | [Large-scale energy platform](https://sarmadkhalique.com/work/energy-management-platform-engineering) | Full-stack delivery and production support on a US residential energy platform with more than 200,000 active users. |
 
