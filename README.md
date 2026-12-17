@@ -20,6 +20,7 @@ Most of my work lives in private client repositories, so it is written up as cas
 | --- | --- |
 | [AI clinical documentation platform](https://sarmadkhalique.com/work/ai-clinical-documentation-platform) | Visit audio becomes reviewable chart drafts, grounded in the patient's records and connected to the EHR. Live at a specialty medical practice in the United States. |
 | [Voice AI agent for member retention calls](https://sarmadkhalique.com/work/voice-ai-member-retention-agent) | Staff start a call to a gym member at risk of leaving, the agent talks with them, and each call becomes a structured next step. Twilio and the OpenAI Realtime API. Built and tested, not launched. |
+| [Voice AI receptionist for a clinic](https://sarmadkhalique.com/work/voice-ai-clinic-receptionist) | A personal project with public code. It verifies the caller, finds free slots and books only after a spoken yes. Deployed and tested on real calls, with measured latency. |
 | [API performance on an AI sales platform](https://sarmadkhalique.com/work/ai-sales-platform-performance-optimization) | Moved the platform to async services and an async database layer, reducing p95 API response time by roughly 60%. |
 | [Multi-tenant AI form builder](https://sarmadkhalique.com/work/ai-form-builder-platform) | Natural-language form generation, a drag-and-drop builder, company workspaces with plan limits, approvals and analytics. |
 | [Real-time voice assistant in a caregiving app](https://sarmadkhalique.com/work/realtime-voice-ai-caregiving-app) | A caregiver task app with a conversational voice assistant, built with the OpenAI Realtime API, Agora and React Native. |
@@ -30,7 +31,7 @@ Two apps I built are public on the App Store: [Oryx Member](https://apps.apple.c
 
 ## Public code
 
-- **[clinic-voice-agent](https://github.com/Sarmad-Khalique/clinic-voice-agent).** A voice AI receptionist for a fictional clinic that answers phone calls and books appointments. LiveKit Agents, Twilio, FastAPI, Celery and Postgres, with a Next.js dashboard. In progress.
+- **[clinic-voice-agent](https://github.com/Sarmad-Khalique/clinic-voice-agent).** A voice AI receptionist for a fictional clinic that answers real phone calls, verifies the caller and books appointments. LiveKit Agents, Deepgram, OpenAI, FastAPI and Postgres. Deployed, with every turn's latency measured: 1.24 s median. [Case study](https://sarmadkhalique.com/work/voice-ai-clinic-receptionist).
 - **[Repo2Prod](https://github.com/Sarmad-Khalique/bob-2-hackathon-repo2prod).** A hackathon project: an IDE extension that turns an unfamiliar repository into a verified, reproducible local runtime.
 
 ## Writing
