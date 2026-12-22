@@ -30,7 +30,7 @@ Two apps I built are public on the App Store: [Oryx Member](https://apps.apple.c
 
 ## Public code
 
-- **[clinic-voice-agent](https://github.com/Sarmad-Khalique/clinic-voice-agent).** A voice AI receptionist for a fictional clinic that answers real phone calls, verifies the caller and books appointments. LiveKit Agents, Deepgram, OpenAI, FastAPI and Postgres. Deployed, with every turn's latency measured: 1.24 s median. [Case study](https://sarmadkhalique.com/work/voice-ai-clinic-receptionist).
+- **[clinic-voice-agent](https://github.com/Sarmad-Khalique/clinic-voice-agent).** A voice AI receptionist for a fictional clinic that answers real phone calls, verifies the caller and books appointments. LiveKit Agents, Deepgram, OpenAI, FastAPI and Postgres. Deployed, with the pause callers hear measured from call recordings: 1.71 s median. [Case study](https://sarmadkhalique.com/work/voice-ai-clinic-receptionist).
 - **[Repo2Prod](https://github.com/Sarmad-Khalique/bob-2-hackathon-repo2prod).** A hackathon project: an IDE extension that turns an unfamiliar repository into a verified, reproducible local runtime.
 
 ## Writing
